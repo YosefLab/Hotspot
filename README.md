@@ -2,7 +2,7 @@
 # Hotspot
 
 > [!NOTE]
-> This Hotspot package is no longer actively maintained. An enhanced, actively maintained implementation of Hotspot is now part of [scviva-tools](https://docs.scviva-tools.org/), the spatial companion package of scvi-tools, as `scviva.tools.harreman.hotspot` (`pip install scviva-tools`).
+> This Hotspot package is no longer actively maintained here. An enhanced, actively maintained implementation of Hotspot is now part of [scviva-tools](https://docs.scviva-tools.org/), the spatial companion package of scvi-tools, as `scviva.tools.harreman.hotspot` (`pip install scviva-tools`).
 > It computes local autocorrelation, pairwise local correlation and module scores with vectorized matrix multiplications (with optional GPU acceleration), making it substantially faster on large datasets.
 > See the [Harreman pipeline tutorial](https://docs.scviva-tools.org/en/latest/tutorials/Visium_colon_Harreman_pipeline.html) for an end-to-end example, including [computing and visualizing module scores](https://docs.scviva-tools.org/en/latest/tutorials/Visium_colon_Harreman_pipeline.html#step-5-compute-and-visualize-module-scores).
 
